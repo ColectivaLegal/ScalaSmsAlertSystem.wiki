@@ -33,5 +33,5 @@ Add basic information about the SMS Alert System and how to use the SMS Alert Sy
 
 Git supports installing a template file that becomes the initial message on creation of a commit message. The following configures a template for all git commit commands on the local machine:
 
-1. Download the git template file to `~/.git_commit_msg.txt.`
+1. Download the git template file found at [[Git-Commit-Template]] and save as `~/.git_commit_msg.txt.`
 1. Install the template file:  `git config --global commit.template ~/.git_commit_msg.txt`
